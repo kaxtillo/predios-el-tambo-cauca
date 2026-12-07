@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "name": "predios_piagua_el_tambo",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-76.77611667, 2.439903333] },
+      "properties": {
+        "predio": "LOS NARANJOS",
+        "municipio": "EL TAMBO",
+        "departamento": "CAUCA",
+        "vereda": "PIAGUA",
+        "ganadero": "FELIPE FABIAN MENESES TROCHEZ",
+        "total_animales_aftosa": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-76.76883833, 2.430953333] },
+      "properties": {
+        "predio": "SANTA BARBARA",
+        "municipio": "EL TAMBO",
+        "departamento": "CAUCA",
+        "vereda": "PIAGUA",
+        "ganadero": "TULIO CESAR HENAO MOSQUERA",
+        "total_animales_aftosa": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-76.791165, 2.441833333] },
+      "properties": {
+        "predio": "EL RETIRO",
+        "municipio": "EL TAMBO",
+        "departamento": "CAUCA",
+        "vereda": "PIAGUA",
+        "ganadero": "JHON EDINSON CASTRO GARCIA",
+        "total_animales_aftosa": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-76.77433, 2.43789] },
+      "properties": {
+        "predio": "SANTA ROSA LOTE",
+        "municipio": "EL TAMBO",
+        "departamento": "CAUCA",
+        "vereda": "PIAGUA",
+        "ganadero": "JOSE JAVIER PEÑA MARTINEZ",
+        "total_animales_aftosa": 26
+      }
+    }
+  ]
+}
