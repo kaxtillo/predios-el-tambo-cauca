@@ -9,7 +9,7 @@
 <style>
   * { box-sizing: border-box; }
   html, body { margin:0; padding:0; height:100%; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  #app { display:flex; height:100%; }
+  #app { display:flex; height:100%; position:relative; }
   #panel { width:330px; min-width:330px; height:100%; overflow-y:auto; background:#fff;
            border-right:1px solid #d5dbe0; padding:14px; z-index:1000; }
   #panel.oculto { display:none; }
@@ -36,10 +36,15 @@
   #leyenda { margin-top:12px; border-top:1px solid #e3e8eb; padding-top:8px; font-size:11px; }
   .lg { display:flex; align-items:center; gap:6px; padding:1.5px 0; color:#41525c; }
   .lg i { width:9px; height:9px; border-radius:50%; display:inline-block; flex:0 0 auto; }
-  #toggle { position:absolute; top:10px; left:344px; z-index:1100; background:#fff;
-            border:1px solid #cdd6dc; border-radius:5px; padding:5px 9px; cursor:pointer;
-            font-size:16px; line-height:1; box-shadow:0 1px 4px rgba(0,0,0,.15); }
+  #toggle { position:absolute; top:10px; left:342px; z-index:1100; background:#fff;
+            border:1px solid #cdd6dc; border-radius:5px; padding:0; cursor:pointer;
+            font-size:16px; line-height:1; width:32px; height:32px;
+            display:flex; align-items:center; justify-content:center;
+            box-shadow:0 1px 4px rgba(0,0,0,.15); }
+  #toggle:hover { background:#f2f7fa; }
   #toggle.oculto { left:10px; }
+  /* el zoom baja para no quedar tapado por el boton de panel */
+  .leaflet-top .leaflet-control-zoom { margin-top:48px !important; }
   .leaflet-popup-content { font-size:12.5px; margin:11px 13px; }
   .pop-h { font-weight:700; color:#12455e; font-size:13.5px; margin-bottom:3px; }
   .pop-r { color:#41525c; margin:1px 0; }
